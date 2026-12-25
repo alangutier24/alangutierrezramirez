@@ -39,9 +39,8 @@ C++ developer with professional experience building real-time physics simulation
 
 Collaborative 3D narrative game developed in Unreal Engine 5 and released on Steam (free, Early Access).
 
-- Implemented and refined gameplay systems and camera controls
-- Worked on lighting, materials and post-processing
-- Debugging and visual optimization
+- Programmed the AI of one of the final bosses in C++ and Behavior Trees
+- Worked on the save system and on the player's interaction with objects
 
 [![Steam](https://img.shields.io/badge/Play%20on%20Steam-000?style=flat-square&logo=steam)](https://store.steampowered.com/app/2999270/Shelley_Manor/)
 
@@ -61,9 +60,11 @@ Third-person shooter set on an uncharted island.
 ---
 
 ### ⚙️ JAM Engine — Team C++ / OpenGL Engine
-> C++ · OpenGL · GLSL · ECS · Team project
+> C++ · OpenGL · GLSL · ECS · Team of three (ESAT)
 
 3D engine written in C++ without a third-party engine. Features include a forward rendering pipeline, real-time lighting with shadow mapping and volumetric lighting, CPU particle systems, an Entity Component System, a sound manager and custom memory allocators.
+
+**My part:** the lighting system in the forward and deferred render paths, and shared work on shadow mapping, the OpenAL sound manager and OBJ mesh loading.
 
 *Team project — source code is not public.*
 
